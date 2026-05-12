@@ -1,17 +1,28 @@
-# restaurant_app
+# restaurant app
+Restaurant App adalah aplikasi mobile berbasis Flutter yang digunakan untuk menampilkan daftar restoran dari API Dicoding. Aplikasi ini memiliki fitur melihat daftar restoran, detail restoran, pencarian restoran, dan daily reminder notification yang menampilkan rekomendasi restoran secara acak.
 
-A new Flutter project.
+1. Teknologi yang digunakan
+- Flutter
+- Dart
+- Provider (state management)
+- REST API
+- HTTP package
+Dart
+Provider (state management)
+REST API
+HTTP package
 
-## Getting Started
+2. Fitur utama
+- Menampilkan daftar restoran dari API
+- Detail restoran lengkap
+- Search restaurant
+- Favorite restaurant
+- Daily reminder notification
+- Responsive UI
 
-This project is a starting point for a Flutter application.
+# Introduction Screens using Flutter
 
-A few resources to get you started if this is your first Flutter project:
+## Preview
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+[![Demo Video](C:\Users\ilham maulaa\Videos\Captures/to/video.mp4)](https://github.com/user-attachments/assets/ea2da975-305d-4ed9-80a8-048f8b9c8d9a
+)
